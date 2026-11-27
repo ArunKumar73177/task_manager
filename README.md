@@ -170,3 +170,4 @@ Flutter Developer (Student)
 🏁 Final Note
 
 This project demonstrates my ability to build production-ready Flutter applications with clean architecture, proper state management, secure data handling, and a strong focus on user experience.
+
